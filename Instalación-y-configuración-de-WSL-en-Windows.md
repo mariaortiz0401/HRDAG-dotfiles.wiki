@@ -85,7 +85,11 @@ Para no tener ningún problema en el futuro en la instalación de nuevos paquete
 
 ![](https://user-images.githubusercontent.com/8922367/87994079-b866fa00-cab1-11ea-872e-b37d604bd9ed.png)
 
-¡Esperar a que termine la descarga y la consola estará lista para utilizar!
+Ejecutar también el comando sudo apt-get upgrade; dar tecla 'y' cuando se pregunte si se desea continuar
+
+![](https://user-images.githubusercontent.com/8922367/87994268-20b5db80-cab2-11ea-9810-2f23882709e0.png)
+
+Esperar a que termine la descarga, cerrar la consola y volverla a abrir para que su uso esté totalmente disponible.
 
 _Nota: Esta es una opción para poder trabajar con bash sin salir de Windows pero no es la única. 
 Existen otras consolas que proporcionan estas funcionalidades, como por ejemplo [cygwin](https://www.cygwin.com/)
