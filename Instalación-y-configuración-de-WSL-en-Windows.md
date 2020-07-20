@@ -42,4 +42,25 @@ Lo primero que se debe realizar para poder utilizar el WSL es habilitarlo en Win
 
 ![](https://user-images.githubusercontent.com/8922367/87991559-0f69d080-caac-11ea-8ccc-ac3a452db976.png)
 
+4. Iniciar la aplicación
+
+![](https://user-images.githubusercontent.com/8922367/87991946-bfd7d480-caac-11ea-9d3c-56cd1bae297c.png)
+
+
 ## Configuración de Ubuntu 20.04 
+
+1. La primera vez que se inicia la consola, se realizará una instalación. Se debe esperar a que termine:
+
+![](https://user-images.githubusercontent.com/8922367/87991948-c1090180-caac-11ea-95dc-faf6c4950785.png)
+
+2. Una vez se termine la instalación, se solicitará un nombre de usuario para el usuario administrador. Suele ser una palabra corta, normalmente relacionada con el nombre de quien usará la consola:
+
+![](https://user-images.githubusercontent.com/8922367/87992763-8acc8180-caae-11ea-84bd-ec24ae3afdf2.png)
+
+3. Luego solicitará una contraseña. Esta contraseña corresponde al usuario creado anteriormente, y se necesitará para instalar cosas como usuario administrador, por eso es importante no olvidarla y siempre tenerla muy presente.
+
+![](https://user-images.githubusercontent.com/8922367/87992764-8b651800-caae-11ea-8cb2-19a65a919ff5.png)
+
+4. Una vez termine la configuración del usuario, la consola se verá así:
+
+![](https://user-images.githubusercontent.com/8922367/87992765-8b651800-caae-11ea-98ab-f7096d4d8f65.png)
