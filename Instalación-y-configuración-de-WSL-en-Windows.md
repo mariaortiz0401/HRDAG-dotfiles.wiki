@@ -81,9 +81,9 @@ Se recomienda realizar una configuración extra sobre el archivo .profile ya que
 
 ## Actualización de paquetes
 
-Para no tener ningún problema en el futuro en la instalación de nuevos paquetes, se recomienda ejecutar el comando `sudo apt update`. Cuando se utiliza el comando sudo, se solicitará la clave de usuario que se proporcionó en el paso 3 de la Configuración de Ubuntu.
+Para no tener ningún problema en el futuro en la instalación de nuevos paquetes, se recomienda ejecutar el comando `sudo apt-get update`. Cuando se utiliza el comando sudo, se solicitará la clave de usuario que se proporcionó en el paso 3 de la Configuración de Ubuntu.
 
-![](https://user-images.githubusercontent.com/8922367/87993749-ec8deb00-cab0-11ea-809f-7ed46423028f.png)
+![](https://user-images.githubusercontent.com/8922367/87994079-b866fa00-cab1-11ea-872e-b37d604bd9ed.png)
 
 ¡Esperar a que termine la descarga y la consola estará lista para utilizar!
 
