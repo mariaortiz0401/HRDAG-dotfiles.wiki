@@ -64,3 +64,19 @@ Lo primero que se debe realizar para poder utilizar el WSL es habilitarlo en Win
 4. Una vez termine la configuración del usuario, la consola se verá así:
 
 ![](https://user-images.githubusercontent.com/8922367/87992765-8b651800-caae-11ea-98ab-f7096d4d8f65.png)
+
+## Configuración de .profile
+
+Se recomienda realizar una configuración extra sobre el archivo .profile ya que, cuando se cierra la consola y se vuelve a abrir, puede no procesarse correctamente el archivo bashrc y, por ende, pueden no ejecutarse bien las configuraciones que allí tengamos alojadas. Una forma de cargar estas configuraciones es ejecutar el comando `source ~/.bashrc` cada vez que se inicie la consola pero, si se añade esta linea al archivo .profile, ubicado en $HOME, se guardará esta configuración de forma permanente. 
+
+1. Abrir el archivo .profile, ubicado en $HOME
+
+![](https://user-images.githubusercontent.com/8922367/87993292-c1ef6280-caaf-11ea-9ed8-0f465f31b33c.png)
+
+2. Añadir la linea `source ~/.bashrc`
+
+![](https://user-images.githubusercontent.com/8922367/87993299-c3208f80-caaf-11ea-91ce-495f2fd0cba1.png)
+
+3. Guardar con `:wq`
+
+
