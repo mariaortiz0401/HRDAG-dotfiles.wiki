@@ -93,7 +93,8 @@ Esperar a que termine la descarga, cerrar la consola y volverla a abrir para que
 
 _Nota: Esta es una opción para poder trabajar con bash sin salir de Windows pero no es la única. 
 Existen otras consolas que proporcionan estas funcionalidades, como por ejemplo [cygwin](https://www.cygwin.com/)
-Cualquier sugerencia es siempre bienvenida_
+
+Cualquier sugerencia es siempre bienvenida_ 👍💯  
 
 
 
