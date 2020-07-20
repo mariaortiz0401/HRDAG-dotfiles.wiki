@@ -10,12 +10,23 @@ Lo primero que se debe realizar para poder utilizar el WSL es habilitarlo en Win
 
 1. Ir a inicio y escribir "Windows PowerShell". Aparecerá esta aplicación:
 
+![](https://user-images.githubusercontent.com/8922367/87991093-075d6100-caab-11ea-98ce-fe9f070573fb.png)
+
 2. Dar click derecho para ejecutar como administrador.
+
+![](https://user-images.githubusercontent.com/8922367/87991125-193f0400-caab-11ea-9815-f205cb82b37f.png)
 
 3. Se abrirá la consola de Windows y en ella se debe copiar lo siguiente:
    `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
 
+![](https://user-images.githubusercontent.com/8922367/87991127-1a703100-caab-11ea-8d83-9c845b3acb2a.png)
+
 4. Ejecutar el comando anterior
 
+![](https://user-images.githubusercontent.com/8922367/87991131-1d6b2180-caab-11ea-96fc-2785ec4200ff.png)
+
 5. Reiniciar el computador cuando termine
+
+
+## Descargar Ubuntu 20.02 
 
