@@ -79,4 +79,18 @@ Se recomienda realizar una configuración extra sobre el archivo .profile ya que
 
 3. Guardar con `:wq`
 
+## Actualización de paquetes
+
+Para no tener ningún problema en el futuro en la instalación de nuevos paquetes, se recomienda ejecutar el comando `sudo apt update`. Cuando se utiliza el comando sudo, se solicitará la clave de usuario que se proporcionó en el paso 3 de la Configuración de Ubuntu.
+
+![](https://user-images.githubusercontent.com/8922367/87993749-ec8deb00-cab0-11ea-809f-7ed46423028f.png)
+
+¡Esperar a que termine la descarga y la consola estará lista para utilizar!
+
+_Nota: Esta es una opción para poder trabajar con bash sin salir de Windows pero no es la única. 
+Existen otras consolas que proporcionan estas funcionalidades, como por ejemplo [cygwin](https://www.cygwin.com/)
+Cualquier sugerencia es siempre bienvenida_
+
+
+
 
