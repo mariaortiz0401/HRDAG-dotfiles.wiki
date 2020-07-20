@@ -91,8 +91,8 @@ Ejecutar también el comando sudo apt-get upgrade; dar tecla 'y' cuando se pregu
 
 Esperar a que termine la descarga, cerrar la consola y volverla a abrir para que su uso esté totalmente disponible.
 
-_Nota: Esta es una opción para poder trabajar con bash sin salir de Windows pero no es la única. _
-_Existen otras consolas que proporcionan estas funcionalidades, como por ejemplo [cygwin](https://www.cygwin.com/)_
+_Nota: Esta es una opción para poder trabajar con bash sin salir de Windows pero no es la única. 
+Existen otras consolas que proporcionan estas funcionalidades, como por ejemplo [cygwin](https://www.cygwin.com/)_
 
 _Cualquier sugerencia es siempre bienvenida 👍💯_  
 
