@@ -10,3 +10,12 @@ Lo primero que se debe realizar para poder utilizar el WSL es habilitarlo en Win
 
 1. Ir a inicio y escribir "Windows PowerShell". Aparecerá esta aplicación:
 
+2. Dar click derecho para ejecutar como administrador.
+
+3. Se abrirá la consola de Windows y en ella se debe copiar lo siguiente:
+   `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
+
+4. Ejecutar el comando anterior
+
+5. Reiniciar el computador cuando termine
+
