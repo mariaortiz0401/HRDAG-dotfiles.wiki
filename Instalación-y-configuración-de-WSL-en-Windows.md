@@ -28,5 +28,18 @@ Lo primero que se debe realizar para poder utilizar el WSL es habilitarlo en Win
 5. Reiniciar el computador cuando termine
 
 
-## Descargar Ubuntu 20.02 
+## Descargar Ubuntu 20.04 
 
+1. Ir a inicio y buscar Microsoft Store
+
+![](https://user-images.githubusercontent.com/8922367/87991430-cf0a5280-caab-11ea-9ebc-b80bf5a47892.png)
+
+2. Buscar "Ubuntu" en la barra superior y seleccionar la versión 20.02
+
+![](https://user-images.githubusercontent.com/8922367/87991431-cf0a5280-caab-11ea-9770-5dc14cb9a51d.png)
+
+3. Descargar la aplicación
+
+![](https://user-images.githubusercontent.com/8922367/87991559-0f69d080-caac-11ea-8ccc-ac3a452db976.png)
+
+## Configuración de Ubuntu 20.04 
